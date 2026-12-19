@@ -10,6 +10,7 @@ An offline-capable plant disease detector for tomato, potato, maize, banana and 
 ## Other projects
 
 - [GeoWaste](https://github.com/JTX7HD/geowaste-management-and-evaluation-system): e-waste collection and valuation platform with a Leaflet map (PHP, MySQL).
+- [Power BI dashboards](https://github.com/JTX7HD/power-bi-dashboards): car sales KPIs and a Netflix content explorer.
 - [Heart disease prediction](https://github.com/JTX7HD/HEART_DISEASE_KNN): KNN classifier in R.
 
 ## Skills
