@@ -4,7 +4,7 @@ Final-year B.Tech student (Computer Science & Engineering) at Amal Jyothi Colleg
 
 ## Featured project
 
-### [AgriVision AI](https://github.com/JTX7HD/agrivision-ai) · [live app](https://agrivision-sepia.vercel.app)
+### [LeafSight](https://github.com/JTX7HD/leafsight) · [live app](https://agrivision-sepia.vercel.app)
 An offline-capable plant disease detector for tomato, potato, maize, banana and chilli. The vision models run in the browser (YOLO11 + MobileNetV3 + Grad-CAM) and the app refuses photos that are not leaves. It publishes its own accuracy gap between lab photos and real field photos instead of hiding it.
 
 ## Other projects
